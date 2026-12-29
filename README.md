@@ -49,6 +49,20 @@
   </tr>
 </table>
 
+## Today in pixels 📅
+
+<p align="center">
+  <a href="https://willian829.github.io/calendario-em-pixels/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Willian829/Willian829/calendar/calendar-dark.gif" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Willian829/Willian829/calendar/calendar-light.gif" />
+      <img width="520" alt="Pixel art calendar with today's date and a lake landscape that changes every month" src="https://raw.githubusercontent.com/Willian829/Willian829/calendar/calendar-light.gif" />
+    </picture>
+  </a>
+</p>
+
+<p align="center"><sub>Redrawn every day. Click it to open the interactive version.</sub></p>
+
 ## Tech stack 🧰
 
 <p align="center"><b>Languages</b><br><br>
